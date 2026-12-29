@@ -1,0 +1,28 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.demo-grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.demo-card {
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+}
+
+.demo-card h3 {
+  margin-top: 0;
+}
+
+.demo-card .tags code {
+  background: #f1f8ff;
+  color: #0366d6;
+  padding: 0.15em 0.4em;
+  border-radius: 3px;
+  font-size: 0.85em;
+}

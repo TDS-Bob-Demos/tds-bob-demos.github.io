@@ -1,0 +1,20 @@
+title: TDS Bob Demos
+description: Demo projects and proof-of-concepts from the TDS Bob team
+baseurl: ""
+url: "https://tds-bob-demos.github.io"
+
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+collections:
+  demos:
+    output: true
+    permalink: /demos/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "demos"
+    values:
+      layout: "demo"
